@@ -64,42 +64,42 @@ NanoForge is engineered as a fast alternative to the Arduino IDE, emphasizing cl
 
 ```
 ┌──────────────────────────────────────────────────────────┐
-│                    NanoForge Application                  │
+│                    NanoForge Application                 │
 ├──────────────────────────────────────────────────────────┤
-│                                                            │
+│                                                          │
 │  ┌─────────────────┐  ┌──────────────────┐               │
 │  │   Code Editor   │  │  Serial Monitor  │               │
 │  │  + Highlighter  │  │  + Auto-Connect  │               │
 │  └────────┬────────┘  └────────┬─────────┘               │
-│           │                    │                          │
-│  ┌────────▼──────────────────────▼─────────┐             │
-│  │    Sensor Data Pipeline                  │             │
-│  │  - Parse CSV values                      │             │
-│  │  - Extract 24 Features (mean/std/rms)    │             │
-│  │  - Real-time plotting                    │             │
-│  └────────┬────────────────────┬────────────┘             │
-│           │                    │                          │
+│           │                    │                         │
+│  ┌────────▼────────────────────▼─────────┐               │
+│  │    Sensor Data Pipeline               │               │
+│  │  - Parse CSV values                   │               │
+│  │  - Extract 24 Features (mean/std/rms) │               │
+│  │  - Real-time plotting                 │               │
+│  └────────┬────────────────────┬─────────┘               │
+│           │                    │                         │
 │  ┌────────▼──────┐  ┌──────────▼──────┐                  │
 │  │ AI/ML Engine  │  │ Data Logger     │                  │
 │  │ - Baseline    │  │ - CSV export    │                  │
 │  │ - Anomaly     │  │ - Timestamps    │                  │
 │  │ - Scoring     │  │ - Batch data    │                  │
 │  └────────┬──────┘  └─────────────────┘                  │
-│           │                                               │
+│           │                                              │
 │  ┌────────▼─────────────────────┐                        │
-│  │  Arduino CLI Integration      │                        │
-│  │  - Compilation                │                        │
-│  │  - Upload (DTR bootloader)    │                        │
-│  │  - Core/Library installation  │                        │
-│  └──────────┬────────────────────┘                        │
-│             │                                              │
-│  ┌──────────▼────────┐                                    │
-│  │ Serial Port I/O   │                                    │
-│  │ - VID/PID match   │                                    │
-│  │ - Multi-threading │                                    │
-│  │ - DTR handshake   │                                    │
-│  └───────────────────┘                                    │
-│                                                            │
+│  │  Arduino CLI Integration     │                        │
+│  │  - Compilation               │                        │
+│  │  - Upload (DTR bootloader)   │                        │
+│  │  - Core/Library installation │                        │
+│  └──────────┬───────────────────┘                        │
+│             │                                            │
+│  ┌──────────▼────────┐                                   │
+│  │ Serial Port I/O   │                                   │
+│  │ - VID/PID match   │                                   │
+│  │ - Multi-threading │                                   │
+│  │ - DTR handshake   │                                   │
+│  └───────────────────┘                                   │
+│                                                          │
 └──────────────────────────────────────────────────────────┘
 ```
 
