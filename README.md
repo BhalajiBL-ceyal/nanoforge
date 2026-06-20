@@ -406,7 +406,7 @@ If you use NanoForge in your research, please cite:
 
 - **GitHub Issues**: [Report a bug](https://github.com/nanoforge/nanoforge/issues/new?template=bug_report.md)
 - **GitHub Discussions**: [Ask a question](https://github.com/nanoforge/nanoforge/discussions/new)
-- **Email**: contact@nanoforge.dev (to be established)
+- **Email**: bhalaji0bl@gmail.com
 
 ## Acknowledgments
 
