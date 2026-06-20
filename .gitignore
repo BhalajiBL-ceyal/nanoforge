@@ -1,0 +1,41 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project files
+*.log
+*.csv
+*.json~
+*.bak
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Documentation builds
+/docs/_build/
+/docs/.jekyll-cache/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.exe
+*.pdb
+
+# Test artifacts
+/tests/**/*.csv
+/tests/**/*.log

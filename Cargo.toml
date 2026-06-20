@@ -1,0 +1,12 @@
+[package]
+name = "nanoforge"
+version = "0.2.0"
+edition = "2021"
+description = "Edge AI development environment for Arduino Nano 33 BLE Sense Rev2"
+license = "MIT"
+
+[dependencies]
+eframe = "0.31"
+egui_plot = "0.31"
+serialport = "4.7"
+rfd = "0.15"
